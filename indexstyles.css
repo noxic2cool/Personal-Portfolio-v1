@@ -1,0 +1,55 @@
+/* header styles */
+
+header {
+    text-align: center;
+}
+
+header ul li {
+    list-style-type: none;
+    display: inline;
+}
+
+.needspace {
+    margin-left: 10px;
+}
+
+#closer {
+    margin-left: -40px;
+}
+
+/* section styles */
+
+section {
+    text-align: center;
+}
+
+section div {
+    border: 2px solid black;
+    box-sizing: border-box;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+/* div styles */
+.grey {
+    background-color: lightgrey;
+}
+
+/* footer styles */
+footer {
+    text-align: center;
+}
+
+/* desktop styles */
+
+@media (min-width: 1024px){
+    .share {
+        width: 33%;
+        float: left;
+    }
+
+    footer {
+        clear: left;
+    }
+
+}
